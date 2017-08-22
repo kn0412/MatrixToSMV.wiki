@@ -1,4 +1,4 @@
 usage
 ```
-java -jar MatrixToSMV.jar <inputfilename> <outputfilename(optional)>
+java -jar MatrixToSMV.jar <inputfilepath> <outputfilepath(optional)>
 ```
