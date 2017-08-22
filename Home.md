@@ -1,1 +1,3 @@
-Welcome to the MatrixToSMV wiki!
+```
+java -jar MatrixToSMV <inputfilename> <outputfilename(optional)>
+```
